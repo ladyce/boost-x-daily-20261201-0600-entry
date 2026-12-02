@@ -1,6 +1,10 @@
 # boost-x-daily-20261201-0600
 
-Entry for the make.fun bounty "Boost make.fun's newest posts on X"
+[![make.fun · boost-x-daily-20261201-0600](https://make.fun/badge/boost-x-daily-20261201-0600.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![rank](https://make.fun/badge/boost-x-daily-20261201-0600/ladyce/boost-x-daily-20261201-0600-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+[![reward](https://make.fun/badge/boost-x-daily-20261201-0600/ladyce/boost-x-daily-20261201-0600-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261201-0600?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261201-0600)
+
+Entry for the make.fun bounty [“Boost make.fun's newest posts on X”](https://make.fun/bounty/boost-x-daily-20261201-0600)
 ($100, top 50 share). Four quote posts by @CepptyF, each quoting a
 different @makefunai pool post, all carrying the play code
 `makefun-puffin-mulberry-robot` in their own words.
@@ -26,3 +30,5 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 It prints one deterministic summary line and exits 0.
+
+Referral code: `e0yf6eg1`.
